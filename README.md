@@ -4,7 +4,7 @@ https://youtu.be/LcgpDKe9Fig
 一、製作流程
 建立 3D 專案與九宮格舞台（Stage_3x3）
 
-使用 Unity 6（6000.6.4f1）建立 3D 專案，並以 9 個 Cube 排列成緊密貼合的 3×3 棋盤舞台。
+使用建立 3D 專案，並以 9 個 Cube 排列成緊密貼合的 3×3 棋盤舞台。
 
 將 9 個舞台方塊的 Box Collider 勾選 Is Trigger，使未接到的掉落物能直接穿過舞台並落出畫面外銷毀；同時將 Main Camera 調整為斜前方俯視角度，搭配 Directional Light 呈現立體陰影。
 
@@ -19,7 +19,7 @@ https://youtu.be/LcgpDKe9Fig
 建立紅色球體（Apple）與深色球體（Bomb），分別設定對應 Tag、將 Layer 設為 Ignore Raycast（避免干擾滑鼠射線判定），並在 Rigidbody 中開啟重力（Use Gravity）與凍結 X、Z 軸水平位移
 ，最後製作成 Prefab。
 
-寫 FallItem.cs 設定物品下墜初速（linearVelocity），當物品掉落超出畫面底部（Y < -2）時自動執行 Destroy 釋放記憶體；當透過 OnTriggerEnter 偵測進入 Basket 範圍時
+寫 FallItem.cs 設定物品下墜初速（linearVelocity），當物品掉落超出畫面底部時自動執行 Destroy 釋放記憶體；當透過 OnTriggerEnter 偵測進入 Basket 範圍時
 ，通知導演腳本更新分數並銷毀自身。
 
 建置物件產生器（ItemSpawner.cs）
